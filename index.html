@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кликер</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <header class="header">
+        <h1>Кликер</h1>
+        <p class="score-label">Очки</p>
+        <p id="score" class="score" aria-live="polite">0</p>
+        <p id="per-second" class="per-second">В секунду: 0</p>
+      </header>
+
+      <button id="click-button" class="click-button" type="button">
+        <span>Нажми меня!</span>
+        <span id="click-power" class="click-power">+1</span>
+      </button>
+
+      <p id="total-clicks" class="total-clicks">Всего нажатий: 0</p>
+
+      <section class="upgrades" aria-labelledby="upgrades-title">
+        <h2 id="upgrades-title">Улучшения</h2>
+        <div class="upgrade-list">
+          <button class="upgrade" data-upgrade="click" type="button">
+            <span class="upgrade-header">
+              <span>Сила клика</span>
+              <span data-level>Уровень 0</span>
+            </span>
+            <span class="upgrade-description">Каждый уровень добавляет +1 к силе клика.</span>
+            <span class="upgrade-cost">Цена: <span data-cost>15</span> очков</span>
+          </button>
+          <button class="upgrade" data-upgrade="auto" type="button">
+            <span class="upgrade-header">
+              <span>Автокликер</span>
+              <span data-level>Уровень 0</span>
+            </span>
+            <span class="upgrade-description">Каждый уровень добавляет +1 очко в секунду.</span>
+            <span class="upgrade-cost">Цена: <span data-cost>100</span> очков</span>
+          </button>
+        </div>
+      </section>
+
+      <button id="reset-button" class="reset-button" type="button">Сбросить прогресс</button>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
